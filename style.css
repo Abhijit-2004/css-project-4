@@ -1,0 +1,199 @@
+/* alpha */
+/*  
+div{
+    height: 200px;
+    width: 200px;
+    background-color: rgba(255, 0, 0, 0.5);
+}
+    */
+
+/* opacity   */
+/*  
+#opacity{
+background-color: #ffa511;
+opacity: 0.5;
+}
+*/
+
+/* transition in css */
+/*  
+div{
+    height: 200px;
+    width: 200px;
+    background-color: #4dff00ff;
+    margin: 0 auto;
+    margin-top: 10px;
+    transition: margin-top 2s;
+   
+  
+}
+div:hover{
+    margin-top: 400px;
+}
+    */
+
+
+    /* transform rotate  */
+/*  
+    section{
+        margin-top: 100px;
+    }
+
+    div{
+        width: 200px;
+        height: 50px;
+        text-align: center;
+        background-color: #7aa874;
+        border: 2px solid black;
+        margin: 10px;
+    }
+
+    div:nth-of-type(2n){
+        background-color:#f7db6a ;
+
+    }
+    div:nth-of-type(3n){
+        background-color: #ebb02d;
+    }
+
+
+    #one{
+        transform: rotate(-45deg);
+    }
+        */
+    /* transform scale */
+
+    /*  
+    #two{
+        transform: scale(0.5);
+    }
+
+    #three{
+        transform: scale(2,0.5);
+    }
+    #four{
+        transform: scaleX(0.5);
+        transform: skew(-30deg);
+    }
+
+*/
+/* box shadow */
+/* 
+div{
+    height: 400px;
+    width: 800px;
+    background-color: #7aa874;
+    margin: 10px auto;
+   background-image: url("road.avif");
+   background-size: contain;
+  
+}
+
+*/
+/* card hover effect */
+/*  
+.card{
+    height: 300px;
+    width: 200px;
+    border: 3px solid black;
+    display: inline-block;
+    margin: 10px;
+    text-align: left;
+    border-radius: 5px;
+    box-shadow: 2px 4px 8px black;
+    transition: 1s;
+
+}
+.desc{
+    padding: 0px 2px 0px 2px;
+}
+
+img{
+    width: 100%;
+    border-radius: 5 px 5px 0px 0px;
+    
+
+}
+
+.card:hover{
+    box-shadow: 0px 8px 16px goldenrod;
+}
+*/
+
+/* position property */
+/*  
+div{
+    height: 100px;
+    width: 100px;
+    text-align: center;
+    background-color: green;
+    border: 3px solid black;
+    margin: 20px;
+    display: inline-block;
+}
+
+
+#static{
+    background-color: yellow;
+    position: static;
+    top: 100px;
+    left: 100px;
+}
+
+#relative{
+    background-color: yellow;
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+
+
+#absolute{
+    background-color: yellow;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+}
+
+#fixed{
+    background-color: yellow;
+    position: fixed;
+    top: 100px;
+    left: 100px;
+}
+
+*/
+
+/* smilely face */
+
+.face{
+    height: 400px;
+    width: 400px;
+    background-color:yellow;
+    border-radius: 50%;
+}
+
+.mouth{
+    height: 75px;
+    width: 200px;
+    background-color: brown;
+    border-radius: 0px 0px 50px 50px;
+    position: absolute;
+    top: 260px;
+    left: 100px;
+}
+
+.left-eye , .right-eye{
+    height: 50px;
+    width: 50px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    display: inline;
+    top: 100px;
+    left: 100px;
+
+}
+.left-eye{
+    left: 250px;
+}
